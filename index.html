@@ -18,7 +18,7 @@
         <nav aria-label="Main navigation">
           <a href="#projects">Projects</a>
           <a href="#skills">Skills</a>
-          <a href="#experience">Résumé</a>
+          <a href="mailto:ahmadzregat552@gmail.com">Contact</a>
         </nav>
       </div>
 
@@ -26,7 +26,7 @@
         <div>
           <p class="eyebrow">Front-End Developer</p>
           <h1>Ahmad Abuizraiq</h1>
-          <p class="lead">I build accessible web interfaces and explore responsive layouts, design systems, and CSS architecture.</p>
+          <p class="lead">I build responsive web interfaces with semantic HTML and CSS. Here are my front-end experiments and C# projects.</p>
         </div>
         <div class="contact">
           <p>Amman, Jordan</p>
@@ -42,28 +42,38 @@
       <h2 id="projects-title">Selected projects</h2>
       <div class="projects">
         <article class="project">
-          <p class="eyebrow">HTML &amp; CSS</p>
-          <h3>CV Website</h3>
-          <p>A responsive front-end portfolio with keyboard navigation and print styles.</p>
-          <a class="text-link" href="https://github.com/Ahmad-Zregat/Cv-Project" aria-label="View CV Website source on GitHub">View source</a>
+          <div class="project-media sandbox-media">
+            <img src="assets/html-sandbox.png" width="785" height="343" alt="The HTML Sandbox preview with the Pine color theme selected." loading="lazy">
+          </div>
+          <div class="project-body">
+            <p class="eyebrow">HTML &amp; CSS</p>
+            <h3>HTML Sandbox</h3>
+            <p>A responsive playground for comparing three color themes. Native radio controls update the preview with CSS.</p>
+            <div class="project-links">
+              <a class="text-link" href="https://ahmad-zregat.github.io/ahmad_test/">Open live demo</a>
+              <a class="text-link" href="https://github.com/Ahmad-Zregat/ahmad_test" aria-label="View HTML Sandbox source on GitHub">Source code</a>
+            </div>
+          </div>
         </article>
         <article class="project">
-          <p class="eyebrow">C# &amp; .NET</p>
-          <h3>Employee Management System</h3>
-          <p>A console demo that models employee types and calculates their salaries.</p>
-          <a class="text-link" href="https://github.com/Ahmad-Zregat/OOP" aria-label="View Employee Management System source on GitHub">View source</a>
-        </article>
-        <article class="project">
-          <p class="eyebrow">HTML &amp; CSS</p>
-          <h3>HTML Sandbox</h3>
-          <p>An interactive preview for exploring color themes and responsive layouts.</p>
-          <a class="text-link" href="https://github.com/Ahmad-Zregat/ahmad_test" aria-label="View HTML Sandbox source on GitHub">View source</a>
+          <div class="project-media console-media">
+            <img src="assets/employee-console.png" width="720" height="521" alt="Terminal preview showing salaries and work status for two sample employees." loading="lazy">
+          </div>
+          <div class="project-body">
+            <p class="eyebrow">C# &amp; .NET</p>
+            <h3>Employee Management System</h3>
+            <p>A console demo that models full-time and part-time employees and calculates their salaries.</p>
+            <div class="project-links">
+              <a class="text-link" href="https://github.com/Ahmad-Zregat/OOP#console-preview">View console preview</a>
+              <a class="text-link" href="https://github.com/Ahmad-Zregat/OOP" aria-label="View Employee Management System source on GitHub">Source code</a>
+            </div>
+          </div>
         </article>
       </div>
     </section>
 
-    <div class="details">
-      <section id="skills" aria-labelledby="skills-title">
+    <section id="skills" class="details" aria-labelledby="skills-title">
+      <div>
         <h2 id="skills-title">Skills</h2>
         <ul class="skills" aria-label="Technical skills">
           <li>Semantic HTML</li>
@@ -72,23 +82,21 @@
           <li>Git &amp; GitHub</li>
           <li>Figma</li>
           <li>Chrome DevTools</li>
+          <li>C#</li>
         </ul>
+      </div>
+      <div>
+        <h3 class="language-title">Languages</h3>
         <dl class="languages">
           <div><dt>Arabic</dt><dd>Native</dd></div>
           <div><dt>English</dt><dd>Professional</dd></div>
         </dl>
-      </section>
-
-      <section id="experience" aria-labelledby="experience-title">
-        <h2 id="experience-title">Résumé sample</h2>
-        <p>These roles and education entries are examples from the original résumé template.</p>
-        <ol class="timeline">
-          <li><h3>Senior Front-End Developer</h3><p>Tech Co · Amman · 2023–Present</p></li>
-          <li><h3>Web Designer</h3><p>Creative Studio · Remote · 2020–2023</p></li>
-          <li><h3>B.Sc. in Computer Science</h3><p>University Name · 2016–2020</p></li>
-        </ol>
-      </section>
-    </div>
+      </div>
+    </section>
   </main>
+
+  <footer class="shell">
+    <a class="text-link" href="https://github.com/Ahmad-Zregat/Cv-Project">Portfolio source code</a>
+  </footer>
 </body>
 </html>

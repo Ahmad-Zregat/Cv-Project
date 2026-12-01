@@ -1,6 +1,6 @@
 # Ahmad Abuizraiq · CV Website
 
-A responsive front-end portfolio and résumé built with semantic HTML and CSS. It includes links to real GitHub projects, keyboard navigation, and a print layout. The example experience and education entries are labeled on the page.
+A responsive front-end portfolio and résumé built with semantic HTML and CSS. It showcases the HTML Sandbox and Employee Management System with project previews, keyboard navigation, and a one-page A4 print layout.
 
 ## Preview locally
 
@@ -20,4 +20,5 @@ GitHub Pages serves the root of the `main` branch. Push to `main` to publish upd
 
 - `index.html` contains the portfolio and résumé content.
 - `styles.css` contains the screen and print layouts.
+- `assets/` contains screenshots of the featured projects.
 - `cv-4.html` redirects the original page URL to the portfolio.
